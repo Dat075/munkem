@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hai ảnh</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="gallery">
+    <figure class="frame">
+      <img src="images/1.jpg" alt="Mun" loading="lazy" />
+      <figcaption>Mun</figcaption>
+    </figure>
+
+    <figure class="frame">
+      <img src="images/2.jpg" alt="Kem" loading="lazy" />
+      <figcaption>Kem</figcaption>
+    </figure>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Đóng">&times;</button>
+    <img class="lightbox__img" id="lightboxImg" alt="" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
